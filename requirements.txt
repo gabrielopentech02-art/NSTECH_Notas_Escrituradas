@@ -1,0 +1,7 @@
+# NSTECH | OPENTECH - Gestão de Notas Escrituradas
+# Python 3.10 ou superior
+flask>=3.0
+pandas>=2.1
+openpyxl>=3.1      # leitura e exportação de .xlsx
+xlrd>=2.0          # leitura de .xls (formato antigo do Excel)
+pytest>=8.0        # apenas para rodar os testes automatizados

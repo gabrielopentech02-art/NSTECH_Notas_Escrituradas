@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# dados e backups (ficam s? na m?quina / OneDrive)
+servidor/dados/
+servidor/backups/
+servidor/logs/
+*.db
+*.db-wal
+*.db-shm
+*.tmp
